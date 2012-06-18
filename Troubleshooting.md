@@ -27,3 +27,7 @@ If your account contains a large number of cloud objects you might need to incre
         export JAVA_OPTS=""
     fi
 ```
+
+# Kill Tomcat process if stuck
+On Mac or Linux, if shutdown.sh does not successfully stop Tomcat, run this command to kill the Tomcat process:
+```kill -9 `ps -ef | grep java.*tomcat | grep -v grep | awk '{print$2}'` &```
