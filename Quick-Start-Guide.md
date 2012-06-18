@@ -1,4 +1,3 @@
-# Quick Start Guide
 
 # Create an AWS key pair
 * Ensure there is at least one EC2 SSH key pair in your AWS account.
