@@ -20,8 +20,8 @@
 1. Open a browser and go to [http://localhost:8080](http://localhost:8080) (or the port you chose)
 1. If the server has never run Asgard before you should see a form requesting your [AWS credentials](https://aws-portal.amazon.com/gp/aws/securityCredentials). 
     * This is a shortcut for creating a minimal Asgard configuration in a default location on your server. You can modify the configuration file later.
-    * If your AWS account already owns some Amazon Machine Images (AMIs) then uncheck "Use public Amazon images" in order to remove clutter from your image lists.
-1. Enter your credentials and wait for the server to load data from the cloud. The screen should refresh automatically when loading is complete after a few minutes.
+    * If your AWS account already owns Amazon Machine Images (AMIs) that you launch, then uncheck "Use public Amazon images" in order to remove clutter from your image lists.
+1. Enter your credentials and wait for the server to load and cache data from the AWS. The screen should refresh automatically when loading is complete after a few minutes.
 
 # Create an application and security group
 1. Click "App"
