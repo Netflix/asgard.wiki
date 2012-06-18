@@ -1,4 +1,4 @@
-#
+# Quick Start Guide
 # Create an AWS key pair
 * Ensure there is at least one EC2 SSH key pair in your AWS account.
 * Create a key pair using the [AWS Management Console](https://console.aws.amazon.com/ec2/home?region=us-east-1&#s=KeyPairs).
