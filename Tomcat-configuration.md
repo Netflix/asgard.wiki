@@ -11,7 +11,7 @@
 
 # Example tomcat/conf/server.xml
 Tested with Tomcat 7
-```
+```xml
 <Server port="8005" shutdown="SHUTDOWN">
   <Listener className="org.apache.catalina.core.AprLifecycleListener" SSLEngine="on" />
   <Listener className="org.apache.catalina.core.JasperListener" />
