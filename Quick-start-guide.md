@@ -3,7 +3,7 @@
 # Create an AWS key pair
 * Ensure there is at least one EC2 SSH key pair in your AWS account.
 * Create a key pair using the [AWS Management Console](https://console.aws.amazon.com/ec2/home?region=us-east-1&#s=KeyPairs).
-* See http://docs.amazonwebservices.com/AWSEC2/latest/UserGuide/generating-a-keypair.html for help using the key pair to gain SSH access to your EC2 instances.
+* See [Amazon's documentation](http://docs.amazonwebservices.com/AWSEC2/latest/UserGuide/generating-a-keypair.html) for help using the key pair to gain SSH access to your EC2 instances.
 
 # Download and run Asgard
 1. Download the latest war from http://netflix.github.com/asgard/
