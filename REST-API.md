@@ -115,24 +115,3 @@ That will do a 302 redirect to a long-running task to terminated instances, wait
 
 ## Find all the instances for a given set of instance IDs
 * (HTML) [[http://asgardprod/us-east-1/instance/find?by=instanceId&value=i-a1aa23c0,i-cfad24ae,i-ddad24bc]]
-
-# Discovery
-Discovery is a Netflix infrastructure service that has not yet been open sourced as of June 2012. Discovery is an optional dependency of Asgard.
-
-## Deactivate a single instance in Discovery
-```curl -d "appName=helloworld&instanceId=i-2df4eb4e&ticket=" http://asgardprod/us-east-1/instance/takeOutOfService```
-
-## Activate a single instance in Discovery
-```curl -d "appName=helloworld&instanceId=i-2df4eb4e&ticket=" http://asgardprod/us-east-1/instance/putInService```
-
-## Get the Discovery status of an instance
-```curl --silent "http://asgardprod/us-east-1/instance/diagnose/i-f09ff692.json" | egrep '"status":' | cut -d\" -f4```
-
-## Get the health check result of an instance
-```curl --silent "http://asgardprod/us-east-1/instance/diagnose/i-f09ff692.json" | egrep '"healthCheck":' | cut -d\" -f4```
-
-# Bakery
-The Bakery is a Netflix infrastructure service for creating AMIs. It has not yet been open sourced as of June 2012. The Bakery adds metadata to AMIs it creates. Asgard consumes that metadata when possible.
-
-## Check what versions of an application are deployed on the instances in an auto scaling group
-If your AMI was created with the Bakery then Asgard will get version info from the appversion tag on the AMI. The version info is displayed on the instance list for an auto scaling group such as [[http://asgardprod/us-east-1/autoScaling/show/helloworld-example]]
