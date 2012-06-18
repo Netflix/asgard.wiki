@@ -1,0 +1,29 @@
+# Troubleshooting
+# Logs
+
+Follow the server logs in case of errors: 
+* apache-tomcat-x/logs/catalina.out
+* apache-tomcat-x/logs/asgard.log
+
+# Increase JVM heap size for larger accounts
+If your account contains a large number of cloud objects you might need to increase Asgard’s memory footprint. It’s also advisable to change the JVM garbage collection settings. To do make these changes, create a setenv.sh file in apache-tomcat-x/bin/ similar to the following code block, then restart Tomcat.
+
+```
+    if [ "$1" == "start" ]; then
+            export JAVA_OPTS=" \
+            -verbose:sizes \
+            -Xmx4g -Xms4g \
+            -Xmn2g \
+            -XX:MaxPermSize=128m \
+            -XX:+HeapDumpOnOutOfMemoryError \
+            -XX:-UseGCOverheadLimit \
+            -XX:+ExplicitGCInvokesConcurrent \
+            -XX:+PrintGCDateStamps -XX:+PrintGCDetails \
+            -XX:+PrintTenuringDistribution \
+            -XX:+CMSClassUnloadingEnabled \
+            -XX:+UseConcMarkSweepGC \
+        "
+    else
+        export JAVA_OPTS=""
+    fi
+```
