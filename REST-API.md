@@ -34,9 +34,9 @@ Do an HTTP GET request for the JSON data for the object. Ignore the response bod
 ## List all the applications in production in JSON
 [[http://asgardprod/application/list.json]]
 
-## List all the auto scaling groups of an application like videometadata in test
-* HTML: [[http://asgardprod/application/show/videometadata]]
-* JSON: [[http://asgardprod/application/show/videometadata.json]]
+## List all the auto scaling groups of an application like helloworld in test
+* HTML: [[http://asgardprod/application/show/helloworld]]
+* JSON: [[http://asgardprod/application/show/helloworld.json]]
 
 ## List all the production instances of an application like helloworld
 * HTML: [[http://asgardprod/us-east-1/instance/list/helloworld]]
