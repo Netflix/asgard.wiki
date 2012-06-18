@@ -10,6 +10,7 @@
     * On Linux you can use IP tables to route port 80 traffic to your preferred Tomcat port.
 
 # Example tomcat/conf/server.xml
+Tested with Tomcat 7
 ```
 <Server port="8005" shutdown="SHUTDOWN">
   <Listener className="org.apache.catalina.core.AprLifecycleListener" SSLEngine="on" />
