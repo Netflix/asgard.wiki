@@ -14,12 +14,7 @@
 1. Copy asgard-x.x.war into apache-tomcat-x/webapps/
 1. Set the context root and port. See [[Tomcat Configuration]].
 1. Run apache-tomcat-x/bin/startup.sh
-1. Troubleshooting
-    1. In case of problems, read these log files
-        * `apache-tomcat-x/logs/catalina.out`
-        * `apache-tomcat-x/logs/asgard.log`
-    1. If shutdown.sh fails to stop the Tomcat process, this command on Mac or Linux will kill the Tomcat process
-    ```kill -9 `ps -ef | grep java.*tomcat | grep -v grep | awk '{print$2}'` &```
+1. See [[Troubleshooting]] if there is a problem
 
 # Provide your AWS account credentials
 1. Open a browser and go to [http://localhost:8080](http://localhost:8080) (or the port you chose)
