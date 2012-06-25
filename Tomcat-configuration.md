@@ -29,7 +29,7 @@ Tested with Tomcat 7
                  cachingAllowed="true"
                  charsetMapperClass="org.apache.catalina.util.CharsetMapper"
                  cookies="true" crossContext="false" displayName="Welcome to Asgard"
-                 docBase="asgard-1.0.war" path="" privileged="false"
+                 docBase="asgard.war" path="" privileged="false"
                  reloadable="false" swallowOutput="false" useNaming="true"
                  wrapperClass="org.apache.catalina.core.StandardWrapper">
         </Context>
