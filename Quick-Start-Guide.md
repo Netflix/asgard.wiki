@@ -7,10 +7,10 @@
 # Download and run Asgard
 1. Download the latest war from http://netflix.github.com/asgard/
     * If your browser changes the file extension "jar" then change it to "war".
-    * asgard-1.0.jar -> asgard-1.0.war
+    * asgard.jar -> asgard.war
 1. Download and expand the latest stable Apache Tomcat from http://tomcat.apache.org/
 1. Delete the contents of apache-tomcat-x/webapps/
-1. Copy asgard-x.x.war into apache-tomcat-x/webapps/
+1. Copy asgard.war into apache-tomcat-x/webapps/
 1. Set the context root and port. See [[Tomcat Configuration]].
 1. Run apache-tomcat-x/bin/startup.sh
 1. See [[Troubleshooting]] if there is a problem
