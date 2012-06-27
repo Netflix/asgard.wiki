@@ -39,3 +39,12 @@ If you want to diagnose the state of a misbehaving server, run this command to d
 On Mac or Linux, if shutdown.sh does not successfully stop Tomcat, run this command to kill the Tomcat process:
 
 ```kill -9 `ps -ef | grep java.*tomcat | grep -v grep | awk '{print$2}'` &```
+
+# Known Issues
+## Asgard fails on Java 7
+Users have reported this error when running Asgard on Java 7.
+```java.lang.IncompatibleClassChangeError: the number of constructors during runtime and compile time for java.io.PrintWriter do not match. Expected 8 but got 9```
+Currently Asgard is only tested with Java 6.
+
+## Asgard hangs in OpenJDK
+Some users have reported problems when running OpenJDK. There have been incompatibilities between Grails and OpenJDK, so switching your JAVA_HOME to Sun/Oracle JDK can fix some problems.
