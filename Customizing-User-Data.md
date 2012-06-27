@@ -1,4 +1,4 @@
-Out of the box, Asgard will generate a generic launch configuration for ASGs that exports some variables containing information about the ASG. However, there it is possible to customize the generated user data with a Groovy based plugin.
+Out of the box, Asgard will generate a generic launch configuration for ASGs that exports some variables containing information about the ASG. However, it is possible to customize the generated user data with a Groovy based plugin.
 
 ## User data defaults
 
