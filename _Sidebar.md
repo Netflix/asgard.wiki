@@ -6,3 +6,4 @@
 * [[Troubleshooting]]
 * [[Support]]
 * [[Videos and Slides]]
+* [[Building From Source]]
