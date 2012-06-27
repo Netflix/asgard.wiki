@@ -47,6 +47,3 @@
 1. Change the AMI Image ID to the AMI that you want to deploy as your helloworld example.
 1. Select the helloworld security group
 1. Submit the form by clicking "Create New Auto Scaling Group" at the bottom
-
-# Building, testing, and running from source
-Asgard is a standard Grails application so building the code, running unit tests, and running the application from source code all follow [Grails conventions](http://grails.org/doc/1.3.7/guide/single.html#2.7 Running an Application).
