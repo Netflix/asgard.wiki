@@ -1,1 +1,0 @@
-Asgard is a standard Grails application so building the code, running unit tests, and running the application from source code all follow [Grails conventions](http://grails.org/doc/1.3.7/guide/single.html#2.7 Running an Application).
