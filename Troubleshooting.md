@@ -32,8 +32,10 @@ If your account contains a large number of cloud objects you might need to incre
 
 # Get a thread dump from Tomcat
 If you want to diagnose the state of a misbehaving server, run this command to dump the current threads to catalina.out:
+
 ```kill -3 `ps -ef | grep java.*tomcat | grep -v grep | awk '{print$2}'` &```
 
 # Kill Tomcat process if stuck
 On Mac or Linux, if shutdown.sh does not successfully stop Tomcat, run this command to kill the Tomcat process:
+
 ```kill -9 `ps -ef | grep java.*tomcat | grep -v grep | awk '{print$2}'` &```
