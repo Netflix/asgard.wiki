@@ -4,7 +4,7 @@
 * Avoid Java 7
 * Avoid OpenJDK
 * Avoid Windows
-* Yes, Asgard runs on Grails, and Grails runs on Java, and Java is supposed to be "run anywhere", except for the fact that users have reported incompatibility problems with Java 7, OpenJDK, and Windows. A future version of Asgard will be Java 7 compatible, and perhaps it will work with OpenJDK eventually. The Windows issue is less likely to get debugged by Netflix engineers, but if you figure it out feel free to send a pull request.
+* Yes, Asgard runs on Grails, and Grails runs on Java, and Java is supposed to be "run anywhere", except for the fact that [Asgard users](https://groups.google.com/group/AsgardUsers) have reported incompatibility problems with Java 7, OpenJDK, and Windows. A future version of Asgard will be Java 7 compatible, and perhaps it will work with OpenJDK eventually. The Windows issue is less likely to get debugged by Netflix engineers, but if you figure it out feel free to send a pull request.
 
 # Create an AWS key pair
 * Ensure there is at least one EC2 SSH key pair in your AWS account.
