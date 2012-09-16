@@ -8,4 +8,4 @@ Netflix has been using Asgard for cloud deployments since early 2010. It was ini
 
 The project became open source on June 25, 2012, announced in [this Netflix Tech Blog post](http://techblog.netflix.com/2012/06/asgard-web-based-cloud-management-and.html).
 
-Refer to the [[Quick start guide]] to get started setting up and using Asgard.
+Refer to the [[Quick Start Guide]] to get started setting up and using Asgard.
