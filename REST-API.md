@@ -106,6 +106,15 @@ That will do a 302 redirect to a long-running task to terminated instances, wait
 ### Launch a temporary instance of an AMI without an Auto Scaling Group
 ```curl -d 'owner=jsmith&pricing=ondemand&imageId=ami-b75d92de&zone=us-east-1d&instanceType=m1.large&selectedGroups=helloworld&selectedGroups=helloworld-frontend' http://asgardprod/us-east-1/image/launch.json```
 
+## Security Groups
+
+## List all security groups in a region such as us-east-1
+[[http://asgardprod/us-east-1/security/list.json]]
+
+## Launch Configurations
+
+## List all launch configurations in a region such as us-east-1
+[[http://asgardprod/us-east-1/launchConfiguration/list.json]]
 
 ## Find Instances By Property
 ### Find all the instances for a given set of private IP addresses
