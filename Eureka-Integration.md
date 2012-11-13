@@ -61,10 +61,7 @@ In your the application.properties file on each instance, configure the app name
 
 ```
 #Name of the application to be identified by other services
-eureka.name=sampleapp
-
-#The port where the service will be running and serving requests
-eureka.port=8001
+eureka.name=sampleservice
 
 #Formula for constructing the URL other tools should use to check the instance's health
 eureka.healthCheckUrl=http://${eureka.hostname}:8001/healthcheck
