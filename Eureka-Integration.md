@@ -83,3 +83,5 @@ Now that Eureka, Asgard, and your instances are configured to work together, you
 * Collates instance counts based on similar state in Eureka, ELBs, and EC2.
 * The Disable button sets all of an ASG's instances to "OUT_OF_SERVICE" in Eureka, in addition to deregistering the instances from ELBs connected to the ASG.
 * The Enable button sets all of an ASG's instances to "UP" in Eureka, in addition to registering the instances with ELBs connected to the ASG.
+
+[[images/cluster-eureka-features.png]]
