@@ -82,3 +82,10 @@ Now that Eureka, Asgard, and your instances are configured to work together, you
 * The Enable button sets all of an ASG's instances to "UP" in Eureka, in addition to registering the instances with ELBs connected to the ASG.
 
 [[images/cluster-eureka-features.png]]
+
+### ASG detail screen
+* Shows health check results for all instances. If fewer than 20 instances, health checks run on page load. If 20 instances or more, the user must click the "Run all health checks" button to see health results.
+* Shows Eureka status for each instance, such as "UP" if the instance is set to receive traffic from other Eureka clients, "OUT_OF_SERVICE" if traffic to the instance is disabled, or "Not found" if the instance has failed to register with Eureka.
+* Controls to select instances and do batch operations on them such as Disable or Enable the instances in Eureka.
+
+[[images/asg-eureka-features.png]]
