@@ -16,7 +16,7 @@ If your account contains a large number of cloud objects you might need to incre
             -verbose:sizes \
             -Xmx4g -Xms4g \
             -Xmn2g \
-            -XX:MaxPermSize=128m \
+            -XX:MaxPermSize=256m \
             -XX:+HeapDumpOnOutOfMemoryError \
             -XX:-UseGCOverheadLimit \
             -XX:+ExplicitGCInvokesConcurrent \
