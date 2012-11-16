@@ -11,8 +11,8 @@
 * Create a key pair using the [AWS Management Console](https://console.aws.amazon.com/ec2/home?region=us-east-1&#s=KeyPairs).
 * See [Amazon's documentation](http://docs.amazonwebservices.com/AWSEC2/latest/UserGuide/generating-a-keypair.html) for help using the key pair to gain SSH access to your EC2 instances.
 
-# Sign up for SQS (it's free)
-* Asgard assumes your AWS account is signed up for multiple cloud services, and may hang when loading caches on startup if one of those services stays unavailable to you. Some users have reported hung startup routines until their account had SQS.
+# Sign up for SQS and SimpleDB (it's free)
+* Asgard assumes your AWS account is signed up for multiple cloud services, and may hang when loading caches on startup if one of those services stays unavailable to you. Some users have reported hung startup routines until their account had SQS and SimpleDB.
 
 # Download and run Asgard
 1. Download the latest war from http://netflix.github.com/asgard/
