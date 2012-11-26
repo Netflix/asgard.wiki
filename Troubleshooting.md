@@ -32,23 +32,31 @@ If your account contains a large number of cloud objects you might need to incre
 
 # Problems getting data from Amazon
 
-If Asgard is failing to start up after several minutes, check your asgard.log file. See if it shows a lot of exceptions filling caches, like this:
+If Asgard is failing to start up after several minutes, check your asgard.log file. See if it shows a lot of exceptions filling caches, like one of these messages:
 ```
 [2012-11-05 17:08:43,772] [background-process-4] com.netflix.asgard.CachedMap Exception filling cache us-east-1 Security Group
 com.amazonaws.AmazonClientException: Unable to unmarshall response (ParseError at [row,col]:[5097,13]
 Message: Read timed out)
 ```
-If so, there might be a lot of metadata in your AWS accounts, combined with a flaky network connection between your Asgard instance and some AWS API endpoints. To work around this, you can start Asgard without waiting for all the caches to load. This means some of your cloud object lists will be empty for a while until their caches succeed in pulling Amazon data.
+```
+[2012-11-26 17:47:32,905] [background-process-6] com.netflix.asgard.CachedMap    Exception filling cache ap-northeast-1 Spot Instance Request
+com.amazonaws.AmazonClientException: Unable to execute HTTP request: Connect to ec2.ap-northeast-1.amazonaws.com/ec2.ap-northeast-1.amazonaws.com/27.0.2.68 timed out
+```
+If so, there might be a lot of metadata in your AWS accounts and/or you may have a flaky network connection between your Asgard instance and some AWS API endpoints. To work around this, you can start Asgard without waiting for all the caches to load. This means some of your cloud object lists will be empty for a while until their caches succeed in pulling Amazon data.
 
 To skip the cache fill initialization process, start up Asgard with this JVM system property flag:
 `-DskipCacheFill=true`
 
-In Tomcat, you can use skipCacheFill by adding a parameter to the JAVA_OPTS configuration in your apache-tomcat-x/bin/setenv.sh file
+You can also limit the set of AWS regions your Asgard instance will interact with. To specify the region names that you want to use, start up Asgard with a comma-separated list of region names in this JVM system property:
+`-DonlyRegions=us-east-1,us-west-1,us-west-2,eu-west-1,ap-northeast-1`
+
+In Tomcat, you can use `skipCacheFill` and/or `onlyRegions` by adding parameters to the JAVA_OPTS configuration in your apache-tomcat-x/bin/setenv.sh file
 
 ```
     if [ "$1" == "start" ]; then
         export JAVA_OPTS=" \
             -DskipCacheFill=true \
+            -DonlyRegions=us-east-1,us-west-2,sa-east-1,ap-northeast-1 \
         "
     else
         export JAVA_OPTS=""
