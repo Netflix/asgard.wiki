@@ -15,9 +15,7 @@
 * Asgard assumes your AWS account is signed up for multiple cloud services, and may hang when loading caches on startup if one of those services stays unavailable to you. Some users have reported hung startup routines until their account had SQS and SimpleDB.
 
 # Download and run Asgard
-1. Download the latest war from http://netflix.github.com/asgard/
-    * If your browser changes the file extension "jar" then change it to "war".
-    * asgard.jar -> asgard.war
+1. Download the latest war from http://netflix.box.com/asgard/
 1. Download and expand the latest stable Apache Tomcat from http://tomcat.apache.org/
 1. Delete the contents of apache-tomcat-x/webapps/
 1. Copy asgard.war into apache-tomcat-x/webapps/
