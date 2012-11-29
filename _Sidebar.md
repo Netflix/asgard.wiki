@@ -9,7 +9,7 @@
 * [[Auto Scaling]]
     * [[Auto Scaling Lessons Learned]]
     * [[Increase Instance Utility]]
-    * [[Auto Scaling Event SNS Notifications]]
+    * [[ASG Event Notifications]]
 * [[Troubleshooting]]
 * [[Support]]
 * [[Videos and Slides]]
