@@ -1,4 +1,4 @@
-# Auto Scaling Intro
+# Auto Scaling
 
 ## Background
 
