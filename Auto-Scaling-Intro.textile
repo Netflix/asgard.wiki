@@ -1,4 +1,4 @@
-h1. Auto Scaling
+h1. Auto Scaling Intro
 
 h2. Background
 
