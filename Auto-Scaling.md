@@ -54,3 +54,7 @@ mon-put-data -namespace "NFLX/TEST" -metric-name "Foo" -value 123
 Servo is an application monitoring library that allows you to register any fields in your Java code as custom metrics published to CloudWatch.
 
 See the [Servo documentation](https://github.com/Netflix/servo/wiki).
+
+## More Info
+
+Refer to the wiki side bar for more documentation about auto scaling.
