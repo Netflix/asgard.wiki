@@ -1,4 +1,6 @@
-This documentation describes the steps to configure auto scale notifications.
+# Auto Scaling Event SNS Notifications
+
+This documentation describes the steps to configure auto scaling event notifications.
 
 ## SNS
 
