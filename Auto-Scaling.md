@@ -2,7 +2,16 @@
 
 ## Background
 
-For those who aren't familiar with Auto Scaling, it is an automation service Amazon provides as part of their cloud offering. It provides features to manage a running pool of servers, including the capability to replace failed instances and automatically grow and shrink the size of the pool.  For a more thorough description, please see the [Amazon Documentation](http://docs.amazonwebservices.com/AutoScaling/latest/DeveloperGuide/WhatIsAutoScaling.html).
+For those who aren't familiar with Auto Scaling, it is an automation service Amazon provides as part of their cloud offering. It provides features to manage a running pool of servers, including the capability to replace failed instances and automatically grow and shrink the size of the pool. For a more thorough description, please see the [Amazon Documentation](http://docs.amazonwebservices.com/AutoScaling/latest/DeveloperGuide/WhatIsAutoScaling.html).
+
+## Amazon Documentation
+
+* [Auto Scaling Getting Started Guide](http://docs.amazonwebservices.com/AutoScaling/latest/GettingStartedGuide)
+* [Auto Scaling Developer Guide](http://docs.amazonwebservices.com/AutoScaling/latest/DeveloperGuide)
+* [Auto Scaling API Reference](http://docs.amazonwebservices.com/AutoScaling/latest/APIReference)
+* [Amazon CloudWatch Getting Started Guide](http://docs.amazonwebservices.com/AutoScaling/latest/GettingStartedGuide)
+* [Amazon CloudWatch Developer Guide](http://docs.amazonwebservices.com/AmazonCloudWatch/latest/DeveloperGuide)
+* [Amazon CloudWatch API Reference](http://docs.amazonwebservices.com/AmazonCloudWatch/latest/APIReference)
 
 ## In case of Emergency (Turn it off)
 * Set min, desired and max to be the same for the group
