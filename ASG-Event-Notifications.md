@@ -1,4 +1,4 @@
-# Auto Scaling Event SNS Notifications
+# ASG Event Notifications
 
 This documentation describes the steps to configure auto scaling event notifications.
 
