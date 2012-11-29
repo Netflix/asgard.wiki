@@ -7,7 +7,7 @@
 * [[Customizing User Data]]
 * [[VPC Configuration]]
 * Auto Scaling
-    * [[Auto Scaling Into]]
+    * [[Auto Scaling Intro]]
     * [[Auto Scaling Lessons Learned]]
 * [[Troubleshooting]]
 * [[Support]]
