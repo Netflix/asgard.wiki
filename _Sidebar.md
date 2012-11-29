@@ -8,6 +8,7 @@
 * [[VPC Configuration]]
 * [[Auto Scaling]]
     * [[Auto Scaling Lessons Learned]]
+    * [[Increase Instance Utility]]
 * [[Troubleshooting]]
 * [[Support]]
 * [[Videos and Slides]]
