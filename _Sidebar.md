@@ -6,8 +6,7 @@
 * [[REST API]]
 * [[Customizing User Data]]
 * [[VPC Configuration]]
-* Auto Scaling
-    * [[Auto Scaling Intro]]
+* [[Auto Scaling Intro]]
     * [[Auto Scaling Lessons Learned]]
 * [[Troubleshooting]]
 * [[Support]]
