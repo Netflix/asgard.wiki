@@ -15,12 +15,11 @@
 * Asgard assumes your AWS account is signed up for multiple cloud services, and may hang when loading caches on startup if one of those services stays unavailable to you. Some users have reported hung startup routines until their account had SQS and SimpleDB.
 
 # Download and run Asgard
-1. Download the latest war from http://netflix.box.com/asgard/
-1. Download and expand the latest stable Apache Tomcat from http://tomcat.apache.org/
-1. Delete the contents of apache-tomcat-x/webapps/
-1. Copy asgard.war into apache-tomcat-x/webapps/
-1. Set the context root and port. See [[Tomcat Configuration]].
-1. Run apache-tomcat-x/bin/startup.sh
+* These instructions cover running Asgard as a standalone jar file with embedded Tomcat. You can also run Asgard in as a war file inside of Tomcat. See [[Tomcat Configuration]] for instructions.
+
+1. Download asgard-standalone.jar from http://netflix.box.com/asgard/
+1. Open a shell a shell and navigate to the directory where you downloaded the jar file.
+1. Run `java -Xmx1024M -XX:MaxPermSize=128m -jar asgard-standalone.jar`
 1. See [[Troubleshooting]] if there is a problem
 
 # Provide your AWS account credentials
