@@ -1,4 +1,15 @@
 # Tomcat Configuration
+
+# Setup
+1. Download the latest war from http://netflix.box.com/asgard/
+1. Download and expand the latest stable Apache Tomcat from http://tomcat.apache.org/
+1. Delete the contents of apache-tomcat-x/webapps/
+1. Copy asgard.war into apache-tomcat-x/webapps/
+1. Set the context root and port. See 'Configuration' below.
+1. Run apache-tomcat-x/bin/startup.sh
+1. See [[Troubleshooting]] if there is a problem
+
+# Configuration
 * Context Root
     * Set Asgard's context root to an empty string in order to omit the war file name from URLs.
     * See `docBase` and `path` in the example below.
