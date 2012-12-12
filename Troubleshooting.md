@@ -74,10 +74,5 @@ On Mac or Linux, if shutdown.sh does not successfully stop Tomcat, run this comm
 ```kill -9 `ps -ef | grep java.*tomcat | grep -v grep | awk '{print$2}'` &```
 
 # Known Issues
-## Asgard fails on Java 7
-Users have reported this error when running Asgard on Java 7.
-```java.lang.IncompatibleClassChangeError: the number of constructors during runtime and compile time for java.io.PrintWriter do not match. Expected 8 but got 9```
-Currently Asgard is only tested with Java 6.
-
-## Asgard hangs in OpenJDK
-Some users have reported problems when running OpenJDK. There have been incompatibilities between Grails and OpenJDK, so switching your JAVA_HOME to Sun/Oracle JDK can fix some problems.
+## Setting up Asgard fails when the user's home directory is read-only
+This seems to mainly affect Windows users, but there have been reports of Linux users seeing this on occasion. If the Asgard config screen won't save credentials, try setting a `ASGARD_HOME` environment variable to a known writable directory and restart Tomcat.
