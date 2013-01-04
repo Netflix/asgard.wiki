@@ -40,4 +40,4 @@ plugin {
     userDataProvider = 'myUserDataProvider'
 }
 ```
-The value of `userDataProvider` will have to match the name of the Spring bean. 
+The value of `userDataProvider` will have to match the name of the Spring bean (usually the class name as lower camel case). 
