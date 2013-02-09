@@ -28,7 +28,8 @@ cloud {
     accountName="prod"
     publicResourceAccounts=[]
 
-    // These are the names of the security groups that should automatically be used for all instances in all regions we use.
+    // These are the names of the security groups that should automatically be
+    // used for all instances in all regions we use.
     defaultSecurityGroups = ['dev-boxes', 'cloud-infrastructure'] 
 }
 ```
