@@ -11,7 +11,7 @@ Eureka is Netflix's open source AWS service registry for resilient mid-tier load
 * Knowing what apps are running where
 * Knowing which instances are healthy
 * Knowing whether a cloud deployment was successful
-* Turning inter-instance mid-tier traffic on and off
+* Turning mid-tier traffic on and off
 
 ## Set up Eureka
 
@@ -19,9 +19,9 @@ To set up Eureka instances, see the Eureka Wiki at https://github.com/Netflix/eu
 
 ## Get a canonical Eureka DNS name per AWS region
 
-For each Amazon region where you use Eureka, use a regular DNS service to register a CNAME for your collection of Eureka instances. For example, let's say you work at Big Acme Anvils and have Eureka running in Amazon's region in Dublin, Ireland. You could set up http://eureka-euwest1.bigacmeanvils.com to point to those Eureka instances using in a round-robin fashion.
+For each Amazon region where you use Eureka, use any DNS service to register a CNAME for your collection of Eureka instances. For example, let's say you work at Big Acme Anvils and have Eureka running in Amazon's region in Dublin, Ireland. You could set up http://eureka-euwest1.bigacmeanvils.com to point to those Eureka instances using in a round-robin fashion.
 
-## Add Eureka to your ~/.asgard/Config.groovy file
+## Add Eureka to your custom Config.groovy file
 
 On your Asgard server(s) there is a configuration file at ~/.asgard/Config.groovy that allows you to use external dependencies such as Eureka. Edit this Groovy file. (Groovy is an alternative JVM language similar to Java.)
 
@@ -30,7 +30,7 @@ Add this line at the top of the file:
 import com.netflix.asgard.Region
 ```
 
-Next, add a block of configuration code like the following near the bottom of Config.groovy. Specify the regions and CNAMEs where you have Eureka running.
+Add a block of configuration code like the following near the bottom of Config.groovy. Specify the regions and CNAMEs where you have Eureka running.
 
 ```
 eureka {
