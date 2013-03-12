@@ -11,6 +11,10 @@ That same URL pattern be applied to other list URLs such as the following.
 * http://asgard/us-east-1/security/list/helloworld
 * http://asgard/us-east-1/cluster/list/helloworld
 
+## How do I add an Elastic Load Balancer (ELB) to an Auto Scaling Group (ASG)?
+
+Amazon Web Services does not currently allow adding ELBs to or removing ELBs from an existing ASG. If you already have an ASG and you wish to associate an ELB, you'll need to create a new ASG with all the relevant ELBs attached at ASG creation time. 
+
 ## How do I restrict access to my Eureka instances in the cloud so that Asgard can call them but outsiders cannot?
 
 ### What options are there for securing the communication between Asgard and Eureka. Assuming HTTPS is already in place, are there options for authentication? The scenario I have is that running Asgard from my desktop, for Asgard to communicate with Eureka its communicating over an open public address. Do you set up a security group entry to only allow certain IP addresses through? If I am sitting behind a dynamic IP address are there other options?
