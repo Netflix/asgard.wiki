@@ -13,4 +13,5 @@
 * [[Troubleshooting]]
 * [[Support]]
 * [[Videos and Slides]]
+* [[Download Snapshot Builds]]
 * [[Building From Source]]
