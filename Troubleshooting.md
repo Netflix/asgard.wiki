@@ -1,5 +1,5 @@
 # Troubleshooting
-# Logs
+## Logs
 
 Follow the server logs in case of errors: 
 * apache-tomcat-x/logs/catalina.out
@@ -7,7 +7,7 @@ Follow the server logs in case of errors:
 
 If you cannot determine the solution, search the [Asgard Google group](http://groups.google.com/group/AsgardUsers) for the error. If you don't find a solution, post your question there.
 
-# Increase JVM heap size for larger accounts
+## Increase JVM heap size for larger accounts
 If your account contains a large number of cloud objects you might need to increase Asgard’s memory footprint. It’s also advisable to change the JVM garbage collection settings. To do make these changes, create a setenv.sh file in apache-tomcat-x/bin/ similar to the following code block, then restart Tomcat.
 
 ```
@@ -30,7 +30,7 @@ If your account contains a large number of cloud objects you might need to incre
     fi
 ```
 
-# Problems getting data from Amazon
+## Problems getting data from Amazon
 
 If Asgard is failing to start up after several minutes, check your asgard.log file. See if it shows a lot of exceptions filling caches, like one of these messages:
 ```
@@ -63,19 +63,19 @@ In Tomcat, you can use `skipCacheFill` and/or `onlyRegions` by adding parameters
     fi
 ```
 
-# Get a thread dump from Tomcat
+## Get a thread dump from Tomcat
 If you want to diagnose the state of a misbehaving server, run this command to dump the current threads to catalina.out:
 
 ```kill -3 `ps -ef | grep java.*tomcat | grep -v grep | awk '{print$2}'` &```
 
-# Kill Tomcat process if stuck
+## Kill Tomcat process if stuck
 On Mac or Linux, if shutdown.sh does not successfully stop Tomcat, run this command to kill the Tomcat process:
 
 ```kill -9 `ps -ef | grep java.*tomcat | grep -v grep | awk '{print$2}'` &```
 
-# Delete Tomcat "work" directory
+## Delete Tomcat "work" directory
 Sometimes a problem with a remote dependency causes all Asgard users to require an upgrade. If everyone's Asgard instance seems happy with the upgrade except yours, try deleting the `work` directory in Tomcat. This can help remove any cached files from an older Asgard installation.
 
-# Known Issues
-## Setting up Asgard fails when the user's home directory is read-only
+## Known Issues
+### Setting up Asgard fails when the user's home directory is read-only
 This seems to mainly affect Windows users, but there have been reports of Linux users seeing this on occasion. If the Asgard config screen won't save credentials, try setting a `ASGARD_HOME` environment variable to a known writable directory and restart Tomcat.
