@@ -73,6 +73,9 @@ On Mac or Linux, if shutdown.sh does not successfully stop Tomcat, run this comm
 
 ```kill -9 `ps -ef | grep java.*tomcat | grep -v grep | awk '{print$2}'` &```
 
+# Delete Tomcat "work" directory
+Sometimes a problem with a remote dependency causes all Asgard users to require an upgrade. If everyone's Asgard instance seems happy with the upgrade except yours, try deleting the `work` directory in Tomcat. This can help remove any cached files from an older Asgard installation.
+
 # Known Issues
 ## Setting up Asgard fails when the user's home directory is read-only
 This seems to mainly affect Windows users, but there have been reports of Linux users seeing this on occasion. If the Asgard config screen won't save credentials, try setting a `ASGARD_HOME` environment variable to a known writable directory and restart Tomcat.
