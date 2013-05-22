@@ -1,6 +1,6 @@
 # Tomcat Configuration
 
-# Setup
+## Setup
 1. Download the latest war from http://netflix.box.com/asgard/
 1. Download and expand the latest stable Apache Tomcat from http://tomcat.apache.org/
 1. Delete the contents of apache-tomcat-x/webapps/
@@ -9,7 +9,7 @@
 1. Run apache-tomcat-x/bin/startup.sh
 1. See [[Troubleshooting]] if there is a problem
 
-# Configuration
+## Configuration
 * Context Root
     * Set Asgard's context root to an empty string in order to omit the war file name from URLs.
     * See `docBase` and `path` in the example below.
@@ -20,7 +20,7 @@
     * Routing traffic through an Apache web server is optional.
     * On Linux you can use IP tables to route port 80 traffic to your preferred Tomcat port.
 
-# Example tomcat/conf/server.xml
+## Example tomcat/conf/server.xml
 Tested with Tomcat 7
 ```xml
 <Server port="8005" shutdown="SHUTDOWN">
