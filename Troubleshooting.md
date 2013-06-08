@@ -30,7 +30,7 @@ If your account contains a large number of cloud objects you might need to incre
     fi
 ```
 
-## Problems getting data from Amazon
+## Problems filling caches
 
 If Asgard is failing to start up after several minutes, check your asgard.log file. See if it shows a lot of exceptions filling caches, like one of these messages:
 ```
@@ -42,7 +42,11 @@ Message: Read timed out)
 [2012-11-26 17:47:32,905] [background-process-6] com.netflix.asgard.CachedMap    Exception filling cache ap-northeast-1 Spot Instance Request
 com.amazonaws.AmazonClientException: Unable to execute HTTP request: Connect to ec2.ap-northeast-1.amazonaws.com/ec2.ap-northeast-1.amazonaws.com/27.0.2.68 timed out
 ```
-If so, there might be a lot of metadata in your AWS accounts and/or you may have a flaky network connection between your Asgard instance and some AWS API endpoints. To work around this, you can start Asgard without waiting for all the caches to load. This means some of your cloud object lists will be empty for a while until their caches succeed in pulling Amazon data.
+If so, there might be a lot of metadata in your AWS accounts and/or you may have a flaky network connection between your Asgard instance and some AWS API endpoints. 
+
+Check http://localhost:8080/cache/list to identify which caches are failing to load. Note that some of them can take a few minutes.
+
+To work around this, you can start Asgard without waiting for all the caches to load. This means some of your cloud object lists will be empty for a while until their caches succeed in pulling Amazon data.
 
 To skip the cache fill initialization process, start up Asgard with this JVM system property flag:
 `-DskipCacheFill=true`
@@ -76,6 +80,12 @@ On Mac or Linux, if shutdown.sh does not successfully stop Tomcat, run this comm
 ## Delete Tomcat "work" directory
 Sometimes a problem with a remote dependency causes all Asgard users to require an upgrade. If everyone's Asgard instance seems happy with the upgrade except yours, try deleting the `work` directory in Tomcat. This can help remove any cached files from an older Asgard installation.
 
+## Check system properties and environment variables
+To be certain of the environment settings of your Asgard instance, access http://localhost:8080/server/props to look at things your JDK vendor and version number, your grails.env, GRAILS_HOME, user.home, user.name, java.version, grails.version and anything else that looks like a clue for troubleshooting.
+
 ## Known Issues
 ### Setting up Asgard fails when the user's home directory is read-only
 This seems to mainly affect Windows users, but there have been reports of Linux users seeing this on occasion. If the Asgard config screen won't save credentials, try setting a `ASGARD_HOME` environment variable to a known writable directory and restart Tomcat.
+
+### Unable to access Asgard with Firefox
+There is currently a sporadic bug on some forms in Asgard when used in Firefox. For safety while we work on a robust fix, Asgard is not accessible in Firefox.
