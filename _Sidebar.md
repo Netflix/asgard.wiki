@@ -6,6 +6,7 @@
 * [[REST API]]
 * [[Customizing User Data]]
 * [[VPC Configuration]]
+* [[Proxy Support]]
 * [[Auto Scaling]]
     * [[Auto Scaling Lessons Learned]]
     * [[Increase Instance Utility]]
