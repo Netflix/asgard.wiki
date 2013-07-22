@@ -2,7 +2,7 @@ As of version 1.1, Asgard can create VPC based Security Groups, Load Balancers, 
 
 You must add a special tag to any subnets that you want to use in Asgard. Note that subnet configuration must currently be done outside of Asgard. An example tag would look like ```immutable_metadata={"purpose":"internal","target":"ec2"}```. This tag is based on several Netflix conventions. Since tags are often limited, we prefer to use the key "immutable_metadata" with a JSON value for attributes that won't change over the lifetime of an object. 
 
-* ```"purpose"``` indicates a type of subnet configuration. Purpose is an open ended set of values that are used to describe the configuration of a subnet. The purpose value is what Asgard will display when choosing subnets. Purposes should be unique within an availability zone, and subnets with the same purpose in different zones should have a common configuration. 
+* ```"purpose"``` indicates a type of subnet configuration. Purpose is an open ended set of values that are used to describe the configuration of a subnet. The purpose value is what Asgard will display when choosing subnets. Purposes should not be reused across VPCs in the same region. Subnets with the same purpose in different zones should have a common configuration. 
 * ```"target"``` determines what kind of AWS object can use the subnet. This allows for partitioning. It is optional and currently has only two valid values ("ec2" and "elb"). If target is unspecified then Asgard will be able to associate both ELBs and ASGs with the subnet.
 
 By convention, Netflix uses these four subnet configurations:
