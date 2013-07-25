@@ -1,4 +1,3 @@
-# Troubleshooting
 ## Logs
 
 Follow the server logs in case of errors: 
