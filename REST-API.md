@@ -122,3 +122,9 @@ That will do a 302 redirect to a long-running task to terminated instances, wait
 
 ### Find all the instances for a given set of instance IDs
 * (HTML) [[http://asgardprod/us-east-1/instance/find?by=instanceId&value=i-a1aa23c0,i-cfad24ae,i-ddad24bc]]
+
+### Create an Application programmatically
+```curl -d "name=batgirl&type=Web+Service&description=Captures+bad+guys&owner=Barbara+Gordon&email=bgordon%40wayneenterprises.com&monitorBucketType=application&ticket=" http://asgardprod/application/save```
+
+### Delete an Application programmatically
+```curl -d "name=batgirl&ticket=" http://nactest.netflix.com/application/delete```
