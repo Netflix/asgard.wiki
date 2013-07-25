@@ -1,5 +1,3 @@
-# Tomcat Configuration
-
 ## Setup
 1. Download the latest war from http://netflix.box.com/asgard/
 1. Download and expand the latest stable Apache Tomcat from http://tomcat.apache.org/
