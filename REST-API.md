@@ -1,5 +1,3 @@
-# REST API
-
 ## General
 
 ### Get JSON or XML data about cloud structures from Asgard
