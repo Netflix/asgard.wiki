@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 ## Environment
 * At Netflix, we run Asgard using Oracle JDK 6 on Linux and Mac. Those are our most tested configurations.
 * We've seen issues with OpenJDK and Java7 in the past, but believe they should be resolved now.
