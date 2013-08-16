@@ -25,7 +25,7 @@ cloud {
     // black logotype.
     envStyle = 'test'
 
-    // The name of the EC2 SSH Keypair that you recommend be used for most deployments.
+    // The name of the EC2 SSH Keypair that you recommend for most deployments.
     defaultKeyName = 'test-keypair-primary'
 }
 
