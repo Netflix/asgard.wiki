@@ -15,4 +15,35 @@ grails.awsAccounts = ['123456789012', '098765432109']
 // interface to show the account nickname instead of the account number.
 grails.awsAccountNames = ['123456789012': 'test', '098765432109': 'prod']
 
+cloud {
+    // Nickname of the current account, for display and messages. Usually this should 
+    // match the first value in grails.awsAccountNames.
+    accountName = 'test'
+
+    // Choose a skin name to change the look and feel of this Asgard GUI. 
+    // 'test' has a black header with red logotype, 'prod' has a red header with 
+    // black logotype.
+    envStyle = 'test'
+
+    // The name of the EC2 SSH Keypair that you recommend be used for most deployments.
+    defaultKeyName = 'test-keypair-primary'
+}
+
+promote {
+    // The address of the Asgard server that should receive all the REST calls to add, 
+    // update, and delete image tags in order keep the image tags identical between the
+    // source and target accounts.
+    targetServer = 'http://asgardprod'
+
+    // Set this to true in order to turn on image replication from this Asgard instance.
+    // Only set this on the source Asgard, not on the target Asgard.
+    imageTags = true
+
+    // The address of the One True Asgard Instance that should be solely responsible for
+    // automated replication of image tags to the tag promotion target account. Asgard
+    // will query this address for its internal host name in order to answer the question 
+    // "Am I the current Asgard instance who should do the tag replication?"
+    canonicalServerForBakeEnvironment = 'http://asgardtest'
+}
+
 ```
