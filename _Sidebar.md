@@ -2,6 +2,7 @@
 * [[Quick Start Guide]]
 * Setup
     * [[Tomcat Configuration]]
+    * [[Asgard Configuration]]
 * [[FAQ]]
 * [[REST API]]
 * [[Customizing User Data]]
