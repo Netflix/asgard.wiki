@@ -3,9 +3,10 @@
 * Setup
     * [[Tomcat Configuration]]
     * [[Asgard Configuration]]
-        * [[Proxy Support]]
         * [[Customizing User Data]]
         * [[VPC Configuration]]
+        * [[Proxy Support]]
+        * [[Adding Facepalm Pictures]]
 * [[FAQ]]
 * [[REST API]]
 * [[Auto Scaling]]
