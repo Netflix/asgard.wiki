@@ -27,6 +27,11 @@ cloud {
 
     // The name of the EC2 SSH Keypair that you recommend for most deployments.
     defaultKeyName = 'test-keypair-primary'
+
+    // The root URL of the build server (probably Jenkins) that Asgard should use
+    // to construct hyperlinks to the builds that generated tagged AMIs through
+    // Aminator. 
+    buildServer = 'http://builds.example.com'
 }
 
 promote {
