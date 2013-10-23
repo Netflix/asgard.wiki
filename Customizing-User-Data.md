@@ -21,23 +21,27 @@ export CLOUD_PARTNERS=
 export CLOUD_REVISION=
 ```
 
-You can consult the [`DefaultUserDataProvider` source](https://github.com/Netflix/asgard/blob/master/src/groovy/com/netflix/asgard/DefaultUserDataProvider.groovy) for more implementation details.
+For implementation details, you can consult the source code for [`DefaultAdvancedUserDataProvider`](https://github.com/Netflix/asgard/blob/master/src/groovy/com/netflix/asgard/DefaultAdvancedUserDataProvider.groovy) which for delegates to [`DefaultUserDataProvider`](https://github.com/Netflix/asgard/blob/master/src/groovy/com/netflix/asgard/DefaultUserDataProvider.groovy) in order to support legacy Asgard plugins.
 
 ## Customizing user data
 
-Asgard has a plugin mechanism based on [Spring's Groovy bean support](http://static.springsource.org/spring/docs/2.5.x/reference/dynamic-language.html#dynamic-language-beans-groovy) which can overwrite the default implementation of user data provider.
+Asgard has a plugin mechanism based on [Spring's Groovy bean support](http://static.springsource.org/spring/docs/2.5.x/reference/dynamic-language.html#dynamic-language-beans-groovy) which can overwrite the default implementation of the advanced user data provider.
 
 In the ASGARD_HOME directory (`~/.asgard` by default), create a `plugins` directory. In this directory, any `.groovy` files will be read in as Spring beans. You can use Spring features like `@Autowired` annotations to pull in other internal Asgard services into your plugin class or implement `InitializingBean` to trigger initialization logic.
 
-Asgard contains an interface [`com.netflix.asgard.plugin.UserDataProvider`](https://github.com/Netflix/asgard/blob/master/src/groovy/com/netflix/asgard/plugin/UserDataProvider.groovy) with a single method:
+Asgard contains an interface [`com.netflix.asgard.plugin.AdvancedUserDataProvider`](https://github.com/Netflix/asgard/blob/master/src/groovy/com/netflix/asgard/plugin/AdvancedUserDataProvider.groovy) with a single method:
 ```groovy
-    String buildUserDataForVariables(UserContext userContext, String appName, String autoScalingGroupName,
-            String launchConfigName)
+    String buildUserData(LaunchContext launchContext)
 ```
-You can create a Groovy class in the `plugins` directory which implements this interface. Asgard can be told to use this plugin as the user data provider by adding an entry to the `Config.groovy` file in ASGARD_HOME:
+
+The [`LaunchContext`](https://github.com/Netflix/asgard/blob/master/src/groovy/com/netflix/asgard/model/LaunchContext.groovy) object contains a variety of objects available at deployment time, which you can use as inputs for your custom logic about how to contruct user data in different situations. That set of objects could increase in the future without the need to alter the plugin interface or your implementation.
+
+For example, Netflix uses a customized strategy for creating user data strings that is conditional on a certain characteristic of the Amazon Machine Image (AMI) getting launched. That conditional logic is provided as an open source example at [`NetflixAdvancedUserDataProvider`](https://github.com/Netflix/asgard/blob/master/src/groovy/com/netflix/asgard/NetflixAdvancedUserDataProvider.groovy). That logic isn't recommended for use outside of Netflix, but it shows the sort of things you can do. One branch of the Netflix user data logic delegates to the legacy UserDataProvider plugin interface where the implementation is closed source (it calls Perforce and concatenates a bunch of complex files in an ugly way.) The other branch of the logic uses the DefaultUserDataProvider class directly without the legacy plugin interface.
+
+You can create a Groovy class in the `plugins` directory which implements the AdvancedUserDataProvider interface. Asgard can be told to use this plugin as the user data provider by adding an entry to the `Config.groovy` file in ASGARD_HOME:
 ```groovy
 plugin {
-    userDataProvider = 'myUserDataProvider'
+    advancedUserDataProvider = 'initechAdvancedUserDataProvider'
 }
 ```
-The value of `userDataProvider` will have to match the name of the Spring bean (usually the class name as lower camel case). 
+The value of `advancedUserDataProvider` will have to match the name of the Spring bean you store in your ~/.asgard/plugins/ directory (usually the class name as lower camel case).
