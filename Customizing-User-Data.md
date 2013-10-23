@@ -45,3 +45,37 @@ plugin {
 }
 ```
 The value of `advancedUserDataProvider` will have to match the name of the Spring bean you store in your ~/.asgard/plugins/ directory (usually the class name as lower camel case).
+
+Contrived example plugin:
+```groovy
+import com.netflix.asgard.DefaultUserDataProvider
+import com.netflix.asgard.UserContext
+import com.netflix.asgard.plugin.AdvancedUserDataProvider
+import com.netflix.asgard.model.LaunchContext
+import javax.xml.bind.DatatypeConverter
+import com.amazonaws.services.ec2.model.Image
+
+/**
+ * Builds user data Initech style.
+ */
+class InitechAdvancedUserDataProvider implements AdvancedUserDataProvider {
+
+    String buildUserData(LaunchContext launchContext) {
+        // Start with Asgard's default user data
+        UserContext userContext = launchContext.userContext
+        String appName = launchContext.application?.name ?: ''
+        String asgName = launchContext.autoScalingGroup?.autoScalingGroupName ?: ''
+        String lcName = launchContext.launchConfiguration?.launchConfigurationName ?: ''
+        DefaultUserDataProvider defaultProvider = new DefaultUserDataProvider()
+        String encoded = defaultProvider.buildUserDataForVariables(userContext, appName, asgName, lcName)
+        String defaultUserData = new String(DatatypeConverter.parseBase64Binary(encoded))
+
+        // Add company specific stuff
+        String initechMantra = "export IS_THIS_BEST_FOR_THE_COMPANY=true\n"
+        Image image = launchContext.image
+        String imgDesc = "export IMAGE_DESC=${image.description ?: ''}\n"
+        String concatenated = defaultUserData + initechMantra + imgDesc
+        DatatypeConverter.printBase64Binary(concatenated.bytes)
+    }
+}
+```
