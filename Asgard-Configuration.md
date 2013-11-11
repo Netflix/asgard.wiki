@@ -32,6 +32,29 @@ cloud {
     // to construct hyperlinks to the builds that generated tagged AMIs through
     // Aminator. 
     buildServer = 'http://builds.example.com'
+
+    // Special cases for how to launch certain instance types.
+    launchConfig {
+
+        // Details about when and how to add EBS volumes in a launch configuration.
+        ebsVolumes {
+
+            // A Closure that takes an instance type string and returns a boolean. 
+            // If true, EBS volumes will be added for the instance type. 
+            // Otherwise, no EBS volumes.
+            instanceTypeNeeds = { String instanceType ->
+                instanceType.startsWith('m3.') // Default implementation
+            }
+
+            // Number of MB of storage each EBS volume will have, if the instance 
+            // type needs EBS volumes.
+            size = 125 // Default value
+
+            // The list of device names of all the EBS volumes that be added, if the 
+            // instance type needs EBS volumes.
+            deviceNames = ['/dev/sdb', '/dev/sdc']
+        }
+    }
 }
 
 promote {
