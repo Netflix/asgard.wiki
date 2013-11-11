@@ -52,7 +52,7 @@ cloud {
 
             // The list of device names of all the EBS volumes that be added, if the 
             // instance type needs EBS volumes.
-            deviceNames = ['/dev/sdb', '/dev/sdc']
+            deviceNames = ['/dev/sdb', '/dev/sdc'] // Default list
         }
     }
 }
