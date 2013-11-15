@@ -46,7 +46,7 @@ cloud {
                 instanceType.startsWith('m3.') // Default implementation
             }
 
-            // Number of MB of storage each EBS volume will have, if the instance 
+            // Number of GB of storage each EBS volume will have, if the instance 
             // type needs EBS volumes.
             size = 125 // Default value
 
