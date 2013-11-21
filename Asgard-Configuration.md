@@ -10,6 +10,7 @@ Optional functions of Asgard can be enabled by editing ~/.asgard/Config.groovy
 // in this list.
 grails.awsAccounts = ['123456789012', '098765432109']
 
+
 // Map of interesting AWS account numbers to account nicknames. These will be 
 // displayed on the home page and may also be used in some parts of the user 
 // interface to show the account nickname instead of the account number.
