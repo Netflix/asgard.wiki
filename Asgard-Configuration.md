@@ -1,6 +1,8 @@
 Optional functions of Asgard can be enabled by editing ~/.asgard/Config.groovy
 
 ```groovy
+import com.netflix.asgard.model.HardwareProfile
+import com.netflix.asgard.model.InstanceTypeData
 
 // List of relevant Amazon Web Services account numbers as strings, starting with the 
 // account primarily used by this Asgard instance. All other accounts in the list are
@@ -33,6 +35,41 @@ cloud {
     // to construct hyperlinks to the builds that generated tagged AMIs through
     // Aminator. 
     buildServer = 'http://builds.example.com'
+
+    // A list of instance types that should be added to the instance types list screen
+    // and the instance types form select fields. By default this custom list is empty,
+    // and only the instance types published in the InstanceType.java enum in the 
+    // aws-java-sdk library are displayed in Asgard.
+    customInstanceTypes = [
+            new InstanceTypeData(linuxOnDemandPrice: 0.15, hardwareProfile:
+                    new HardwareProfile(instanceType: 'c3.large',
+                            family: 'Compute Optimized', group: 'c3', size: 'Large',
+                            arch: '64-bit', vCpu: '2', ecu: '7', mem: '3.75',
+                            storage: '2 x 16', ebsOptim: '-', netPerf: '?')),
+            new InstanceTypeData(linuxOnDemandPrice: 0.30, hardwareProfile:
+                    new HardwareProfile(instanceType: 'c3.xlarge',
+                            family: 'Compute Optimized', group: 'c3',
+                            size: 'Extra Large', arch: '64-bit', vCpu: '4', ecu: '14',
+                            mem: '7', storage: '2 x 40', ebsOptim: '-', netPerf: '?')),
+            new InstanceTypeData(linuxOnDemandPrice: 0.60, hardwareProfile:
+                    new HardwareProfile(instanceType: 'c3.2xlarge',
+                            family: 'Compute Optimized', group: 'c3',
+                            size: 'Double Extra Large', arch: '64-bit', vCpu: '8',
+                            ecu: '28', mem: '15', storage: '2 x 80', ebsOptim: '-',
+                            netPerf: '?')),
+            new InstanceTypeData(linuxOnDemandPrice: 1.20, hardwareProfile:
+                    new HardwareProfile(instanceType: 'c3.4xlarge',
+                            family: 'Compute Optimized', group: 'c3',
+                            size: 'Quadruple Extra Large', arch: '64-bit', vCpu: '16',
+                            ecu: '55', mem: '30', storage: '2 x 160', ebsOptim: '-',
+                            netPerf: '?')),
+            new InstanceTypeData(linuxOnDemandPrice: 2.40, hardwareProfile:
+                    new HardwareProfile(instanceType: 'c3.8xlarge',
+                            family: 'Compute Optimized', group: 'c3',
+                            size: 'Eight Extra Large', arch: '64-bit', vCpu: '32',
+                            ecu: '108', mem: '60', storage: '2 x 320', ebsOptim: '-',
+                            netPerf: '?')),
+    ]
 
     // Special cases for how to launch certain instance types.
     launchConfig {
