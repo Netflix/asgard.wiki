@@ -1,6 +1,6 @@
 Optional functions of Asgard can be enabled by editing ~/.asgard/Config.groovy
 
-Note: The following customInstanceTypes is not compatible with asgard-1.3.1. See [this version of Groovy.conf](https://github.com/Netflix/asgard/blob/cce4d6a4cd1fe252d25ebd5b87b188b659583ce7/grails-app/conf/Config.groovy) for a 1.3.1 compatible version
+Note: The following customInstanceTypes is not compatible with asgard-1.3.1. See [this version of Config.groovy](https://github.com/Netflix/asgard/blob/cce4d6a4cd1fe252d25ebd5b87b188b659583ce7/grails-app/conf/Config.groovy) for a 1.3.1 compatible version
 
 ```groovy
 import com.netflix.asgard.model.HardwareProfile
