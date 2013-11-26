@@ -43,12 +43,24 @@ com.amazonaws.AmazonClientException: Unable to execute HTTP request: Connect to 
 ```
 If so, there might be a lot of metadata in your AWS accounts and/or you may have a flaky network connection between your Asgard instance and some AWS API endpoints. 
 
-Check [[http://localhost:8080/cache/list]] to identify which caches are failing to load. Note that some of them can take a few minutes.
+### Find stale caches
 
-To work around this, you can start Asgard without waiting for all the caches to load. This means some of your cloud object lists will be empty for a while until their caches succeed in pulling Amazon data.
+Check [[http://localhost:8080/cache/list]] to identify which caches are failing to load. Note that some of them can take a few minutes. 
 
-To skip the cache fill initialization process, start up Asgard with this JVM system property flag:
+### Manual single cache fill
+
+If you suspect a cache recently failed to load once and you want to instigate an immediate attempt to fill that cache again, find the cache's name from the cache list linked above, such as `Multi-region Queue`, and then send an HTTP POST request to Asgard like this:
+
+`curl -d "id=Multi-region Queue" http://localhost:8080/cache/fill`
+
+If you have patience then there is no reason to do force a cache fill event, because all caches try to fill themselves regularly anyway.
+
+### Skip cache fill
+
+If you want to start up Asgard and let users access it before all the caches are warm, then some of your cloud object lists will be empty for a while until their caches succeed in pulling data from Amazon and other endpoints. To skip the cache fill initialization process, start up Asgard with this JVM system property flag:
 `-DskipCacheFill=true`
+
+### Reduce AWS regions
 
 You can also limit the set of AWS regions your Asgard instance will interact with. To specify the region names that you want to use, start up Asgard with a comma-separated list of region names in this JVM system property:
 `-DonlyRegions=us-east-1,us-west-1,us-west-2,eu-west-1,ap-northeast-1`
