@@ -99,4 +99,4 @@ To be certain of the environment settings of your Asgard instance, access [[http
 This seems to mainly affect Windows users, but there have been reports of Linux users seeing this on occasion. If the Asgard config screen won't save credentials, try setting an `ASGARD_HOME` environment variable to a known writable directory and restart Tomcat.
 
 ### Unable to access Asgard with Firefox
-There is currently a sporadic bug on some forms in Asgard when used in Firefox. For safety while we work on a robust fix, Asgard is not accessible in Firefox.
+There is currently a sporadic bug on some forms in Asgard when used in Firefox. For safety while we work on a robust fix, Asgard is read-only in Firefox.
