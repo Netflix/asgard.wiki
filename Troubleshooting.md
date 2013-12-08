@@ -53,7 +53,7 @@ If you suspect a cache recently failed to load once and you want to instigate an
 
 `curl -d "id=Multi-region Queue" http://localhost:8080/cache/fill`
 
-If you have patience then there is no reason to do force a cache fill event, because all caches try to fill themselves regularly anyway.
+If you have enough patience then there is no reason to force a cache to fill, because all caches try to fill themselves regularly anyway.
 
 ### Skip cache fill
 
