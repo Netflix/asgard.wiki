@@ -23,7 +23,7 @@ Don't allow global access to Eureka over a public IP address.
 
 A security group entry is a good way to restrict access to Eureka instances running in the cloud. That's what Netflix does. There isn't currently any facility for authenticating with Eureka, so your Network architecture is important for security.
 
-For example, at Netflix, all our cloud instances including Eureka have a set of security groups that Asgard applies to all ASGs. You can configure Asgard to apply your own special "apple everywhere" security groups. On your Asgard machine, edit Config.groovy which is located in your $ASGARD_HOME directory. By default that directory is ~/.asgard
+For example, at Netflix, all our cloud instances including Eureka have a set of security groups that Asgard applies to all ASGs. You can configure Asgard to apply your own special "apply everywhere" security groups. On your Asgard machine, edit Config.groovy which is located in your $ASGARD_HOME directory. By default that directory is ~/.asgard
 
 Inside the "cloud" configuration section, add a defaultSecurityGroups entry like this:
 
