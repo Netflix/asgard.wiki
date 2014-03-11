@@ -44,6 +44,8 @@ curl -sL -w "%{http_code}" http://asgardprod/us-east-1/autoScaling/show/hellowor
 
 ## Clusters and Auto Scaling Groups
 
+*Note: omit the checkHealth parameter from all examples below if Eureka service is not in use*
+
 ### List all the instances in a cluster
 * HTML: [[http://asgardprod/us-east-1/cluster/show/helloworld-debug]]
 * JSON: [[http://asgardprod/us-east-1/cluster/show/helloworld-debug.json]]
@@ -75,6 +77,7 @@ Let's say the ASG is helloworld-example-v000 and the new size you want is 4.
 
 
 Change those values based on what you would use in the rolling push graphical user interface http://asgardprod/us-east-1/push/editRolling/helloworld-testeng
+
 
 ### Create the next ASG in an existing cluster such as helloworld-example
     curl -d "name=helloworld-example&imageId=ami-40788629&trafficAllowed=true&checkHealth=true" http://asgardprod/us-east-1/cluster/createNextGroup
