@@ -3,6 +3,7 @@
 * Setup
     * [[Tomcat Configuration]]
     * [[Asgard Configuration]]
+        * [[Amazon-IAM-Role-Policies]]
         * [[Customizing User Data]]
         * [[VPC Configuration]]
         * [[Proxy Support]]
