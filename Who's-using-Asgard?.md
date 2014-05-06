@@ -9,3 +9,4 @@
 * [vimov](http://www.vimov.com/)
 * [InfoSpace](http://infospace.com/)
 * [FullContact](http://www.fullcontact.com)
+* [Millicom Digital Ventures](http://www.millicomdigitalventures.com/)
