@@ -10,3 +10,4 @@
 * [InfoSpace](http://infospace.com/)
 * [FullContact](http://www.fullcontact.com)
 * [Millicom Digital Ventures](http://www.millicomdigitalventures.com/)
+* [Beamly](http://beamly.com/)
