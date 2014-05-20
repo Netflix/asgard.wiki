@@ -20,8 +20,8 @@ For those who aren't familiar with Auto Scaling, it is an automation service Ama
 as-suspend-processes MyAutoScalingGroup
 as-resume-processes MyAutoScalingGroup
 ```
-    * [AWS Quick Reference](http://docs.amazonwebservices.com/AutoScaling/latest/DeveloperGuide/US_SuspendResume.html)
-    * [AWS Detailed Doc](http://docs.amazonwebservices.com/AutoScaling/latest/APIReference/API_SuspendProcesses.html)
+* [AWS Quick Reference](http://docs.amazonwebservices.com/AutoScaling/latest/DeveloperGuide/US_SuspendResume.html)
+* [AWS Detailed Doc](http://docs.amazonwebservices.com/AutoScaling/latest/APIReference/API_SuspendProcesses.html)
 
 ## Metrics Published by Amazon
 
