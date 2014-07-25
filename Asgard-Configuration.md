@@ -25,6 +25,7 @@ cloud {
     // Nickname of the current account, for display and messages. Usually this 
     // should match the first value in grails.awsAccountNames.
     accountName = 'test'
+    // imageTagMasterAccount = 'test' // Enable if using tag promotion
 
     // Choose a skin name to change the look and feel of this Asgard GUI.
     // 'test' has a black header with red logotype, 'prod' has a red header with
