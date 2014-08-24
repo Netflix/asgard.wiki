@@ -11,3 +11,4 @@
 * [FullContact](http://www.fullcontact.com)
 * [Millicom Digital Ventures](http://www.millicomdigitalventures.com/)
 * [Beamly](http://beamly.com/)
+* [Brinqa](http://brinqa.com/)
