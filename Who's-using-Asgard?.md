@@ -12,3 +12,4 @@
 * [Millicom Digital Ventures](http://www.millicomdigitalventures.com/)
 * [Beamly](http://beamly.com/)
 * [Brinqa](http://brinqa.com/)
+* [Brad's Deals](http://www.bradsdeals.com/)
