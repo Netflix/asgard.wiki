@@ -6,3 +6,11 @@ If you wish to skip the step of setting up Grails, you can invoke the grailsw sc
 ```
 ./grailsw run-app
 ```
+
+Javascript, Node, Grunt
+Some of the newer features, like the automated deployment, depend on resources that [need to be build with Grunt]((http://yeoman.io/learning/)). Make sure that you have installed NodeJS, grunt-cli, and bower, then run these commands.
+```
+npm install
+bower install
+grunt
+```
