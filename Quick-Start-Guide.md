@@ -14,7 +14,7 @@
 ## Download and run Asgard
 * These instructions cover running Asgard as a standalone jar file with embedded Tomcat. You can also run Asgard in as a war file inside of Tomcat. See [[Tomcat Configuration]] for instructions.
 
-1. Download asgard-standalone.jar from http://netflix.box.com/asgard/
+1. Download asgard-standalone.jar from [https://github.com/Netflix/asgard/releases](https://github.com/Netflix/asgard/releases)
 1. Open a shell and navigate to the directory where you downloaded the jar file.
 1. Run `java -Xmx1024M -XX:MaxPermSize=128m -jar asgard-standalone.jar`
 1. See [[Troubleshooting]] if there is a problem
