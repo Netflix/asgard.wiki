@@ -48,7 +48,7 @@ The value of `advancedUserDataProvider` will have to match the name of the Sprin
 
 Contrived example plugin:
 ```groovy
-import com.netflix.asgard.DefaultUserDataProvider
+import com.netflix.asgard.userdata.DefaultUserDataProvider
 import com.netflix.asgard.UserContext
 import com.netflix.asgard.plugin.AdvancedUserDataProvider
 import com.netflix.asgard.model.LaunchContext
